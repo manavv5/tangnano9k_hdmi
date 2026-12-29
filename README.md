@@ -1,9 +1,11 @@
-# 01 Solid colour
+# Tang Nano 9K HDMI projects
 
-Fills a 640x480 HDMI screen with one colour. Brings up the PLL, video timing and TMDS output.
-Main experiment was for red , green , blue (RGB) , but i also added and tested orange and purple for my curiosity 
-works for every color , standard hexadecimal codes are needed .
+640x480 HDMI video in Verilog on the Sipeed Tang Nano 9K, built with Gowin IDE and displayed on a TV.
 
-Gowin files: `common/vga_timing.v`, `common/tmds.v`, `common/hdmi_tx.v`, `top.v`, `tn9k.cst`
+![Red screen on TV](01_Solid_Color/photos/red_solid_color.jpeg)
 
-Change the value of `pixel` in `top.v` to try other colours.
+| Project | What it does |
+|---|---|
+| [01 Solid colour](01_Solid_Color) | Fills the screen with one colour |
+
+Shared video timing and HDMI output modules are in `common/`.
